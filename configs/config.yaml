@@ -1,0 +1,93 @@
+# 银行系统性风险预测模型配置
+# 论文：基于图神经网络的多层金融网络风险传播建模
+
+# 数据配置
+data:
+  root_dir: "/root/autodl-tmp/GNN/data"
+  stock_file: "bank_stock_with_sentiment.csv"
+  financial_file: "bank_financial_data.csv"
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  window_size: 20  # 时间窗口（天）
+  predict_horizon: 10  # 从5增加到10，预测更长期风险（变化范围更大）
+
+# 网络构建
+network:
+  correlation_threshold: 0.5  # 相关性阈值
+  granger_lag: 5  # Granger因果滞后阶数
+  granger_pvalue: 0.05  # Granger p值阈值
+
+# 模型配置
+model:
+  # 节点特征维度
+  node_features: 10  # [close, volume, return, volatility, sentiment, news_count, ...]
+
+  # GNN架构
+  gnn_type: "GAT"  # GCN, GAT, GraphSAGE
+  hidden_dim: 128  # 从64增大到128，增加模型容量
+  num_layers: 3
+  dropout: 0.1  # 从0.3降低到0.1，减少正则化
+
+  # 多模态融合
+  fusion_method: "cross_attention"  # concat, cross_attention, gated
+  text_embed_dim: 64  # 从32增大到64
+  fusion_heads: 4
+
+  # 时序建模
+  use_temporal: true
+  lstm_hidden: 128  # 从64增大到128
+  lstm_layers: 2
+
+  # 输出
+  output_dim: 1  # 回归任务（风险值）
+
+# 训练配置
+training:
+  epochs: 30
+  batch_size: 16  # 从32改为16，更小batch更稳定
+  learning_rate: 0.001  # 改回0.001，更激进学习
+  weight_decay: 0.00001  # 进一步降低，减少过度正则化
+
+  # 优化器
+  optimizer: "Adam"  # Adam, AdamW, SGD
+  scheduler: "CosineAnnealing"  # None, StepLR, CosineAnnealing
+
+  # 早停
+  early_stopping: true
+  patience: 40  # 从30增加到40
+
+  # 损失函数
+  loss_fn: "MSE"  # 改回MSE，更直接
+
+  # GPU
+  device: "cuda"  # cuda, cpu
+  num_workers: 4
+
+# 日志配置
+logging:
+  log_dir: "/root/autodl-tmp/GNN/bank_risk_model/logs"
+  save_freq: 10  # 每N个epoch保存一次
+  tensorboard: true
+  print_freq: 5
+
+# checkpoint配置
+checkpoint:
+  save_dir: "/root/autodl-tmp/GNN/bank_risk_model/checkpoints"
+  save_best: true
+  save_last: true
+  monitor: "val_loss"  # val_loss, val_r2
+
+# 评估指标
+metrics:
+  - "MSE"
+  - "MAE"
+  - "R2"
+  - "RMSE"
+  - "Correlation"
+
+# 实验配置
+experiment:
+  name: "bank_risk_gnn_v1"
+  seed: 42
+  notes: "基于GAT的多模态融合风险预测模型"

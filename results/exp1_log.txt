@@ -1,0 +1,311 @@
+Loading data (once)...
+Data loaded in 30.5s. Train=833, Val=178, Test=179
+
+===== Model: Ours =====
+  seed=42: MAE=0.00444 RMSE=0.00674 Spearman=0.2254 (11s)
+  seed=123: MAE=0.00439 RMSE=0.00724 Spearman=0.3252 (12s)
+  seed=456: MAE=0.00496 RMSE=0.00780 Spearman=0.2116 (8s)
+  seed=789: MAE=0.00424 RMSE=0.00708 Spearman=0.3553 (13s)
+  seed=2024: MAE=0.00438 RMSE=0.00723 Spearman=0.2955 (19s)
+
+===== Model: T-GCN =====
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+  seed=42: MAE=0.00440 RMSE=0.00725 Spearman=0.0000 (21s)
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_corr = float(spearmanr(predictions, targets).correlation)
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+  seed=123: MAE=0.00440 RMSE=0.00726 Spearman=0.0000 (30s)
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+  seed=456: MAE=0.00448 RMSE=0.00700 Spearman=0.0000 (21s)
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+  seed=789: MAE=0.00441 RMSE=0.00728 Spearman=0.0000 (17s)
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+  seed=2024: MAE=0.00440 RMSE=0.00727 Spearman=0.0000 (31s)
+
+===== Model: GraphTransformer =====
+  seed=42: MAE=0.00471 RMSE=0.00757 Spearman=0.2641 (14s)
+  seed=123: MAE=0.00503 RMSE=0.00783 Spearman=0.2511 (7s)
+  seed=456: MAE=0.00452 RMSE=0.00712 Spearman=0.2991 (11s)
+  seed=789: MAE=0.00444 RMSE=0.00711 Spearman=0.2733 (9s)
+  seed=2024: MAE=0.00465 RMSE=0.00753 Spearman=0.3026 (11s)
+
+===== Model: LSTM-Attention =====
+  seed=42: MAE=0.00430 RMSE=0.00721 Spearman=0.2302 (8s)
+  seed=123: MAE=0.00430 RMSE=0.00715 Spearman=0.2295 (9s)
+  seed=456: MAE=0.00430 RMSE=0.00717 Spearman=0.2337 (11s)
+  seed=789: MAE=0.00503 RMSE=0.00699 Spearman=0.2312 (16s)
+  seed=2024: MAE=0.00619 RMSE=0.00921 Spearman=0.2329 (14s)
+
+===== Model: GraphSAGE =====
+  seed=42: MAE=0.00469 RMSE=0.00729 Spearman=0.2673 (4s)
+  seed=123: MAE=0.00473 RMSE=0.00771 Spearman=0.2003 (4s)
+  seed=456: MAE=0.00442 RMSE=0.00744 Spearman=0.2775 (4s)
+  seed=789: MAE=0.00451 RMSE=0.00730 Spearman=0.2877 (4s)
+  seed=2024: MAE=0.00460 RMSE=0.00740 Spearman=0.2857 (4s)
+
+===== Model: STGCN =====
+  seed=42: MAE=0.00500 RMSE=0.00753 Spearman=0.1721 (66s)
+  seed=123: MAE=0.00516 RMSE=0.00732 Spearman=0.2446 (62s)
+  seed=456: MAE=0.00571 RMSE=0.00781 Spearman=0.2058 (75s)
+  seed=789: MAE=0.00516 RMSE=0.00754 Spearman=0.2417 (65s)
+  seed=2024: MAE=0.00536 RMSE=0.00754 Spearman=0.2308 (50s)
+
+===== Model: GIN =====
+  seed=42: MAE=0.00465 RMSE=0.00714 Spearman=0.2262 (7s)
+  seed=123: MAE=0.00441 RMSE=0.00743 Spearman=0.2466 (5s)
+  seed=456: MAE=0.00439 RMSE=0.00735 Spearman=0.1963 (6s)
+  seed=789: MAE=0.00441 RMSE=0.00730 Spearman=0.0088 (5s)
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/root/autodl-tmp/第二次交付文件/experiments_v3/exp_utils.py:50: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  with warnings.catch_warnings():
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+  seed=2024: MAE=0.00426 RMSE=0.00728 Spearman=0.3473 (7s)
+
+
+========== SUMMARY TABLE (Mean ± Std across 5 seeds) ==========
+Model                MAE                RMSE               Spearman           MSE            
+-----------------------------------------------------------------------------------------------
+Ours                 0.00448±0.00025   0.00722±0.00034   0.2826±0.0558   5.22e-05
+T-GCN                0.00442±0.00003   0.00721±0.00011   0.0000±0.0000   5.20e-05
+GraphTransformer     0.00467±0.00020   0.00743±0.00028   0.2780±0.0200   5.53e-05
+LSTM-Attention       0.00483±0.00074   0.00755±0.00084   0.2315±0.0016   5.77e-05
+GraphSAGE            0.00459±0.00011   0.00743±0.00015   0.2637±0.0325   5.52e-05
+STGCN                0.00528±0.00025   0.00755±0.00016   0.2190±0.0271   5.70e-05
+GIN                  0.00442±0.00013   0.00730±0.00009   0.2050±0.1105   5.33e-05
+
+Results saved to /root/autodl-tmp/第二次交付文件/experiments_v3/results

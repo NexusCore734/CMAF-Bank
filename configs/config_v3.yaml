@@ -1,0 +1,65 @@
+# Bank Systemic Risk Prediction - Revision V3 Configuration
+data:
+  root_dir: "/root/autodl-tmp/第二次交付文件/experiments_v3/data"
+  stock_file: "bank_stock_with_sentiment.csv"
+  financial_file: "bank_financial_data.csv"
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  window_size: 20
+  predict_horizon: 10
+
+network:
+  correlation_threshold: 0.5
+  granger_lag: 5
+  granger_pvalue: 0.05
+
+model:
+  node_features: 7
+  gnn_type: "GAT"
+  hidden_dim: 64
+  num_layers: 3
+  dropout: 0.3
+  fusion_method: "cross_attention"
+  text_embed_dim: 32
+  fusion_heads: 4
+  use_temporal: true
+  lstm_hidden: 64
+  lstm_layers: 2
+  output_dim: 1
+
+training:
+  epochs: 30
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  optimizer: "Adam"
+  scheduler: "CosineAnnealing"
+  early_stopping: true
+  patience: 10
+  loss_fn: "MSE"
+  device: "cuda"
+  num_workers: 0
+
+logging:
+  log_dir: "/root/autodl-tmp/第二次交付文件/experiments_v3/logs"
+  save_freq: 100
+  tensorboard: false
+  print_freq: 5
+
+checkpoint:
+  save_dir: "/root/autodl-tmp/第二次交付文件/experiments_v3/checkpoints"
+  save_best: true
+  save_last: false
+  monitor: "val_loss"
+
+metrics:
+  - "MSE"
+  - "MAE"
+  - "RMSE"
+  - "Spearman"
+
+experiment:
+  name: "bank_risk_v3"
+  seed: 42
+  notes: "Revision V3 with multi-seed, crisis analysis, robustness checks"

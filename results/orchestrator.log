@@ -1,0 +1,177 @@
+=========================================
+  STARTING ALL REMAINING EXPERIMENTS
+  Sat May  2 15:13:31 CST 2026
+=========================================
+Sat May  2 15:21:01 CST 2026 -- exp1 finished, starting remaining exps
+=========================================
+  EXP 2: CRISIS-WINDOW ANALYSIS
+=========================================
+Test set: 2506 predictions, 22 crisis samples / 179 total samples
+Crisis predictions: 308, Non-crisis: 2198
+
+========== TABLE 3: Performance by Market Regime ==========
+Model                Full MAE           NonCrisis MAE      Crisis MAE        
+---------------------------------------------------------------------------
+GIN                  0.00442±0.00013   0.00457±0.00012   0.00340±0.00016
+GraphSAGE            0.00459±0.00011   0.00472±0.00011   0.00363±0.00015
+GraphTransformer     0.00467±0.00020   0.00481±0.00020   0.00363±0.00026
+LSTM-Attention       0.00483±0.00074   0.00500±0.00074   0.00360±0.00076
+Ours                 0.00448±0.00025   0.00463±0.00026   0.00341±0.00022
+STGCN                0.00528±0.00025   0.00533±0.00022   0.00494±0.00058
+T-GCN                0.00442±0.00003   0.00458±0.00004   0.00327±0.00001
+
+Ours vs T-GCN improvement:
+  Non-crisis: -1.2%
+  Crisis    : -4.3%
+=========================================
+  EXP 3: ALTERNATIVE NETWORKS
+=========================================
+
+===== Network: correlation =====
+  Network has 91 edges (undirected)
+  seed=42: MAE=0.00444 RMSE=0.00674 Spearman=0.2254 (41s)
+  seed=123: MAE=0.00439 RMSE=0.00724 Spearman=0.3252 (40s)
+  seed=456: MAE=0.00496 RMSE=0.00780 Spearman=0.2116 (36s)
+
+===== Network: dcc =====
+  Network has 78 edges (undirected)
+  seed=42: MAE=0.00431 RMSE=0.00693 Spearman=0.3738 (43s)
+  seed=123: MAE=0.00441 RMSE=0.00719 Spearman=-0.1025 (42s)
+  seed=456: MAE=0.00465 RMSE=0.00762 Spearman=0.1660 (46s)
+
+===== Network: partial =====
+  Network has 7 edges (undirected)
+  seed=42: MAE=0.00472 RMSE=0.00716 Spearman=0.2020 (43s)
+  seed=123: MAE=0.00479 RMSE=0.00740 Spearman=0.1859 (41s)
+  seed=456: MAE=0.00515 RMSE=0.00772 Spearman=0.2537 (40s)
+
+===== Network: granger =====
+  Network has 45 edges (undirected)
+  seed=42: MAE=0.00449 RMSE=0.00722 Spearman=-0.0552 (49s)
+  seed=123: MAE=0.00448 RMSE=0.00719 Spearman=0.1287 (40s)
+  seed=456: MAE=0.00449 RMSE=0.00735 Spearman=0.0189 (45s)
+
+========== TABLE 4: Alternative Network Construction ==========
+Network              MAE                RMSE               Spearman          
+---------------------------------------------------------------------------
+Rolling Pearson      0.00459±0.00026   0.00726±0.00043   0.2541±0.0506
+DCC-GARCH            0.00446±0.00014   0.00725±0.00028   0.1458±0.1950
+Partial corr         0.00489±0.00019   0.00742±0.00023   0.2138±0.0289
+Granger causality    0.00449±0.00001   0.00725±0.00007   0.0308±0.0756
+=========================================
+  EXP 4: THRESHOLD SENSITIVITY
+=========================================
+
+===== Threshold: 0.3 =====
+  Edges: 91
+  seed=42: MAE=0.00444 (41s)
+  seed=123: MAE=0.00439 (42s)
+  seed=456: MAE=0.00496 (38s)
+
+===== Threshold: 0.4 =====
+  Edges: 91
+  seed=42: MAE=0.00444 (40s)
+  seed=123: MAE=0.00439 (42s)
+  seed=456: MAE=0.00496 (39s)
+
+===== Threshold: 0.5 =====
+  Edges: 91
+  seed=42: MAE=0.00444 (40s)
+  seed=123: MAE=0.00439 (42s)
+  seed=456: MAE=0.00496 (38s)
+
+===== Threshold: 0.6 =====
+  Edges: 73
+  seed=42: MAE=0.00415 (47s)
+  seed=123: MAE=0.00397 (41s)
+  seed=456: MAE=0.00502 (38s)
+
+===== Threshold: 0.7 =====
+  Edges: 31
+  seed=42: MAE=0.00474 (47s)
+  seed=123: MAE=0.00457 (41s)
+  seed=456: MAE=0.00421 (43s)
+
+========== Threshold Sensitivity ==========
+Threshold    #Edges     MAE                RMSE               Spearman       
+---------------------------------------------------------------------------
+0.3          91         0.00459±0.00026   0.00726±0.00043   0.2541
+0.4          91         0.00459±0.00026   0.00726±0.00043   0.2541
+0.5          91         0.00459±0.00026   0.00726±0.00043   0.2541
+0.6          73         0.00438±0.00046   0.00694±0.00040   0.3715
+0.7          31         0.00450±0.00022   0.00694±0.00035   0.3957
+=========================================
+  EXP 5: COVID EXCLUSION
+=========================================
+===== Including COVID =====
+  [full] seed=42: MAE=0.00444 (40s)
+  [full] seed=123: MAE=0.00439 (42s)
+  [full] seed=456: MAE=0.00496 (38s)
+
+===== Excluding COVID =====
+  [exclude] seed=42: MAE=0.00430 (45s)
+  [exclude] seed=123: MAE=0.00437 (42s)
+  [exclude] seed=456: MAE=0.00435 (40s)
+
+========== COVID Exclusion Test ==========
+full_sample     MAE=0.00459±0.00026  RMSE=0.00726±0.00043  Spearman=0.2541
+excl_covid      MAE=0.00434±0.00003  RMSE=0.00717±0.00006  Spearman=0.3083
+=========================================
+  EXP 7: SHAP / FEATURE ATTRIBUTION
+=========================================
+Training model for attribution...
+Test MAE: 0.00444, Spearman: 0.2254
+
+Computing gradient-based attribution...
+Traceback (most recent call last):
+  File "/root/autodl-tmp/第二次交付文件/experiments_v3/exp7_shap_analysis.py", line 195, in <module>
+    main()
+  File "/root/autodl-tmp/第二次交付文件/experiments_v3/exp7_shap_analysis.py", line 133, in main
+    importances, preds, targets, in_crisis = gradient_attribution(model, test_loader)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/第二次交付文件/experiments_v3/exp7_shap_analysis.py", line 77, in gradient_attribution
+    out.sum().backward()
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/_tensor.py", line 647, in backward
+    torch.autograd.backward(
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/autograd/__init__.py", line 354, in backward
+    _engine_run_backward(
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/autograd/graph.py", line 829, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: cudnn RNN backward can only be called in training mode
+=========================================
+  EXP 8: ROLLING-WINDOW OOS
+=========================================
+Total samples: 1190
+Number of rolling windows: 11
+  Window 0: MAE=0.00516 RMSE=0.00737 Spearman=0.4341 (8s)
+  Window 1: MAE=0.00542 RMSE=0.00671 Spearman=0.4768 (7s)
+  Window 2: MAE=0.00481 RMSE=0.00559 Spearman=0.4467 (7s)
+  Window 3: MAE=0.00525 RMSE=0.00733 Spearman=0.4808 (7s)
+  Window 4: MAE=0.00505 RMSE=0.00573 Spearman=0.5178 (7s)
+  Window 5: MAE=0.00479 RMSE=0.00750 Spearman=0.3299 (6s)
+  Window 6: MAE=0.00490 RMSE=0.00569 Spearman=0.3189 (6s)
+  Window 7: MAE=0.00319 RMSE=0.00436 Spearman=0.1357 (7s)
+  Window 8: MAE=0.00352 RMSE=0.00540 Spearman=0.1241 (6s)
+  Window 9: MAE=0.00346 RMSE=0.00400 Spearman=0.2214 (6s)
+  Window 10: MAE=0.00483 RMSE=0.00723 Spearman=0.1168 (7s)
+
+========== Rolling-Window OOS (11 windows) ==========
+MAE:      0.00458 ± 0.00076
+RMSE:     0.00608 ± 0.00118
+Spearman: 0.3275 ± 0.1482
+=========================================
+  EXP 9: GENERATE FIGURES
+=========================================
+Saved /root/autodl-tmp/第二次交付文件/experiments_v3/figures/fig_main_comparison.png
+Saved /root/autodl-tmp/第二次交付文件/experiments_v3/figures/fig_crisis.png
+Saved /root/autodl-tmp/第二次交付文件/experiments_v3/figures/fig_alt_networks.png
+Saved /root/autodl-tmp/第二次交付文件/experiments_v3/figures/fig_threshold.png
+Saved /root/autodl-tmp/第二次交付文件/experiments_v3/figures/fig_rolling.png
+Saved /root/autodl-tmp/第二次交付文件/experiments_v3/figures/fig_covid.png
+
+All figures saved to /root/autodl-tmp/第二次交付文件/experiments_v3/figures
+=========================================
+  ALL EXPERIMENTS COMPLETE
+  Sat May  2 15:46:41 CST 2026
+=========================================
